@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "backend", "backend", "{A8AB941F-00CC-44E2-9BD1-F722C74FB89B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BioSignal.Api", "backend\BioSignal.Api\BioSignal.Api.csproj", "{532672D2-464C-4F07-9A1D-73A39ECE1216}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BioSignal.Tests", "backend\BioSignal.Tests\BioSignal.Tests.csproj", "{C50997CF-104E-4489-80CB-1AD64961676C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BioSignal.LoadTest", "backend\BioSignal.LoadTest\BioSignal.LoadTest.csproj", "{5A3A6B2A-5BFF-4BF7-BD87-64BE01818A68}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{532672D2-464C-4F07-9A1D-73A39ECE1216}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{532672D2-464C-4F07-9A1D-73A39ECE1216}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{532672D2-464C-4F07-9A1D-73A39ECE1216}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{532672D2-464C-4F07-9A1D-73A39ECE1216}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C50997CF-104E-4489-80CB-1AD64961676C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C50997CF-104E-4489-80CB-1AD64961676C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C50997CF-104E-4489-80CB-1AD64961676C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C50997CF-104E-4489-80CB-1AD64961676C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5A3A6B2A-5BFF-4BF7-BD87-64BE01818A68}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A3A6B2A-5BFF-4BF7-BD87-64BE01818A68}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A3A6B2A-5BFF-4BF7-BD87-64BE01818A68}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A3A6B2A-5BFF-4BF7-BD87-64BE01818A68}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{532672D2-464C-4F07-9A1D-73A39ECE1216} = {A8AB941F-00CC-44E2-9BD1-F722C74FB89B}
+		{C50997CF-104E-4489-80CB-1AD64961676C} = {A8AB941F-00CC-44E2-9BD1-F722C74FB89B}
+		{5A3A6B2A-5BFF-4BF7-BD87-64BE01818A68} = {A8AB941F-00CC-44E2-9BD1-F722C74FB89B}
+	EndGlobalSection
+EndGlobal

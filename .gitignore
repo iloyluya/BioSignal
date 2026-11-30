@@ -1,0 +1,48 @@
+# .NET
+bin/
+obj/
+*.user
+.vs/
+TestResults/
+publish/
+
+# Çalışma verisi: SQLite veritabanı (ilk çalıştırmada yeniden oluşturulur)
+backend/BioSignal.Api/App_Data/
+backend/BioSignal.Api/wwwroot/
+*.db
+*.db-shm
+*.db-wal
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Editör / işletim sistemi
+.vscode/*
+!.vscode/extensions.json
+Thumbs.db
+.DS_Store
+
+# --- ortak ---
+node_modules/
+bin/
+obj/
+.vs/
+.vscode/
+.idea/
+dist/
+publish/
+.output/
+.nuxt/
+.data/
+TestResults/
+App_Data/
+workspace/
+*.db
+*.db-shm
+*.db-wal
+*.tsbuildinfo
+.env
+Thumbs.db
+.DS_Store
